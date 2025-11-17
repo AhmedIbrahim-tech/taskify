@@ -1,0 +1,87 @@
+/* ConfirmDialog Styles */
+.MuiDialog-paper {
+  border-radius: 24px !important;
+  padding: 8px;
+  background: rgba(255, 255, 255, 0.98) !important;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3) !important;
+}
+
+.MuiDialogTitle-root {
+  text-align: center;
+  font-weight: 800 !important;
+  color: #1f2937 !important;
+  font-size: 1.5rem !important;
+  padding: 24px 24px 16px 24px !important;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.MuiDialogContent-root {
+  padding: 24px !important;
+}
+
+.MuiDialogContentText-root {
+  text-align: center;
+  font-size: 1rem !important;
+  color: #6b7280 !important;
+  font-weight: 500;
+  line-height: 1.6;
+}
+
+.MuiDialogActions-root {
+  padding: 16px 24px 24px 24px !important;
+  gap: 12px;
+  justify-content: center;
+}
+
+.MuiDialogActions-root .MuiButton-root {
+  min-width: 100px;
+  border-radius: 12px !important;
+  font-weight: 600 !important;
+  padding: 10px 24px !important;
+  text-transform: none !important;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+}
+
+.MuiDialogActions-root .MuiButton-root:first-of-type {
+  background-color: #f3f4f6 !important;
+  color: #6b7280 !important;
+}
+
+.MuiDialogActions-root .MuiButton-root:first-of-type:hover {
+  background-color: #e5e7eb !important;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1) !important;
+}
+
+.MuiDialogActions-root .MuiButton-root:last-of-type {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15) !important;
+}
+
+.MuiDialogActions-root .MuiButton-root:last-of-type:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2) !important;
+}
+
+/* Input fields in edit dialog */
+.MuiDialogContent-root .MuiTextField-root {
+  margin-bottom: 16px;
+}
+
+.MuiDialogContent-root .MuiTextField-root .MuiOutlinedInput-root {
+  border-radius: 12px !important;
+  background-color: #f8f9fa !important;
+  transition: all 0.3s ease !important;
+}
+
+.MuiDialogContent-root .MuiTextField-root .MuiOutlinedInput-root:hover {
+  background-color: #f0f0f0 !important;
+}
+
+.MuiDialogContent-root .MuiTextField-root .MuiOutlinedInput-root.Mui-focused {
+  background-color: white !important;
+  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1) !important;
+}

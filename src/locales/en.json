@@ -1,0 +1,23 @@
+{
+  "notifications": {
+    "todo": {
+      "add": {
+        "success": "Todo added successfully!",
+        "error": "Failed to add todo"
+      },
+      "update": {
+        "success": "Todo updated successfully!",
+        "error": "Failed to update todo",
+        "status": "Todo status updated"
+      },
+      "delete": {
+        "success": "Todo deleted successfully!",
+        "error": "Failed to delete todo"
+      },
+      "load": {
+        "error": "Failed to load todos"
+      }
+    }
+  }
+}
+
